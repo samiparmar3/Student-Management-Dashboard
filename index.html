@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Management Dashboard</h1>
+
+    <div class="form-container">
+        <input type="text" id="name" placeholder="Student Name">
+
+        <input type="number" id="marks" placeholder="Marks">
+
+        <select id="attendance">
+            <option value="Present">Present</option>
+            <option value="Absent">Absent</option>
+        </select>
+
+        <button id="addBtn">Add Student</button>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="search" placeholder="Search Student">
+    </div>
+
+    <div class="analytics">
+
+        <div class="card">
+            <h3>Total Students</h3>
+            <p id="totalStudents">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Average Marks</h3>
+            <p id="avgMarks">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Present Students</h3>
+            <p id="presentCount">0</p>
+        </div>
+
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Marks</th>
+                <th>Attendance</th>
+                <th>Grade</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentList"></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
